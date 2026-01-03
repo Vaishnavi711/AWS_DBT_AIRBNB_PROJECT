@@ -1,0 +1,24 @@
+clear:
+  outputs:
+    dev:
+      account: HPPJJIT-UK43801
+      database: AIRBNB
+      password: Sutherland12345
+      role: ACCOUNTADMIN
+      schema: dbt_schema
+      threads: 1
+      type: snowflake
+      user: vaish
+      warehouse: COMPUTE_WH
+  target: dev
+dbt_project:
+  outputs:
+    dev:
+      catalog: dbt_dev
+      host: dbc-dcd67510-712a.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/f2d4a5f5084380c6
+      schema: default
+      threads: 1
+      token: dapidapi35f219c99c645dd59be10eb83b74f400
+      type: databricks
+  target: dev
